@@ -1,0 +1,67 @@
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="font-size:15px; text-align:left; width:360px">
+	<tbody>
+		<tr>
+			<td>
+			<table align="center" border="0" cellpadding="0" cellspacing="0" style="font-size:15px; width:340px">
+				<tbody>
+					<tr>
+						<td style="font-family:georgia; font-size:9pt; line-height:18px"><sup><sub style="font-size:1em">𓈒　a perpetual work in progress.</sub></sup></td>
+						<td style="font-family:courier new; font-size:9pt; text-align:right"><sup><sub style="font-size:1em">VOL. 01</sub></sup></td>
+					</tr>
+				</tbody>
+			</table>
+
+			<div style="border-color:#b28b99; border-radius:5px; border-style:solid; border-width:1px; height:78px; margin:auto; overflow:hidden; width:338px"><img alt="" height="736" src="https://i.pinimg.com/736x/4f/94/93/4f94934255c0c90ce10ce6d7aead7e82.jpg" style="display:block; height:auto; object-fit:cover; width:736px" width="736" /></div>
+
+			<table align="center" border="0" cellpadding="0" cellspacing="0" style="font-size:15px; margin-top:-15px; position:relative; width:318px">
+				<tbody>
+					<tr>
+						<td style="vertical-align:top; width:100px">
+						<div style="border-color:#b28b99; border-radius:5px; border-style:solid; border-width:1px; box-shadow:#f7edf0 999px 0px inset; height:103px; width:88px">
+						<div style="border-radius:3px; height:95px; margin:4px auto; overflow:hidden; width:80px"><img alt="" height="736" src="https://i.pinimg.com/736x/42/c3/c8/42c3c8dd9efbd9d86da1740d02f7b8e9.jpg" style="display:block; height:auto; object-fit:cover; width:736px" width="736" /></div>
+						</div>
+
+						<div style="height:0px">
+						<div style="border-color:#b28b99; border-radius:100%; border-style:solid dashed; border-width:1px; height:42px; margin-left:64px; margin-top:-27px; width:42px">&nbsp;</div>
+						</div>
+						</td>
+						<td style="vertical-align:top; width:218px">
+						<div class="uhLight" style="border-color:#b28b99; border-radius:4px; border-style:dashed; border-width:1px; box-shadow:#f6e9ee 999px 0px inset; font-family:georgia; font-size:15pt; font-style:italic; font-weight:900; letter-spacing:-1px; line-height:28px; margin-top:3px; text-align:center; text-shadow:#85596d 0px 0px 1px, #85596d 0px 0px 1px, #85596d 0px 0px 1px, #85596d 0px 0px 1px, #85596d 0px 0px 1px, #c7a1b1 2px 2px 0px, #c7a1b1 3px 3px 0px; width:216px">thinking&nbsp;of you.</div>
+
+						<div style="font-family:georgia; font-size:9pt; font-weight:bold; line-height:18px; margin-left:4px; margin-top:5px">sami. she/her. 8teen.</div>
+
+						<div style="font-family:arial; font-size:8pt; line-height:13px; margin:2px auto; text-align:justify; width:208px"><span style="font-family:georgia; font-size:1em; text-align:justify">i love anime, gaming, and food! My favorite video game is The Elder scrolls: VI but i also really love overwatch 2! i am a gm tank player so lmk if you wanna play ♡ ^.^</span></div>
+
+						<div style="border-color:#b28b99; border-style:dashed; border-width:1px 0px 0px; font-family:georgia; font-size:9pt; font-style:italic; line-height:17px; margin:6px auto 0px; text-align:right; width:208px"><sup><sub style="font-size:1em">always eating good food.　♡</sub></sup></div>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+
+			<div style="height:16px">&nbsp;</div>
+
+			<div class="uhDark" style="border-color:#b28b99; border-radius:4px; border-style:dashed; border-width:1px; box-shadow:#f5e8ed 999px 0px inset; margin:auto; width:338px">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" style="font-size:15px; width:330px">
+				<tbody>
+					<tr>
+						<td style="font-family:georgia; font-size:8pt; line-height:23px; text-align:center; width:82px"><sup><sub style="font-size:1em">01.</sub></sup> main.</td>
+						<td style="border-color:#b28b99; border-style:dashed; border-width:0px 0px 0px 1px; font-family:georgia; font-size:8pt; line-height:23px; text-align:center; width:83px"><sup><sub style="font-size:1em">02.</sub></sup> interests.</td>
+						<td style="border-color:#b28b99; border-style:dashed; border-width:0px 0px 0px 1px; font-family:georgia; font-size:8pt; line-height:23px; text-align:center; width:83px"><sup><sub style="font-size:1em">03.</sub></sup> friends.</td>
+						<td style="border-color:#b28b99; border-style:dashed; border-width:0px 0px 0px 1px; font-family:georgia; font-size:8pt; line-height:23px; text-align:center; width:82px"><sup><sub style="font-size:1em">04.</sub></sup> ext.</td>
+					</tr>
+				</tbody>
+			</table>
+			</div>
+
+			<table align="center" border="0" cellpadding="0" cellspacing="0" style="font-size:15px; width:340px">
+				<tbody>
+					<tr>
+						<td style="font-family:courier new; font-size:9pt; line-height:20px"><sup><sub style="font-size:1em">FIG. 001 , 002</sub></sup></td>
+						<td style="font-family:georgia; font-size:9pt; font-style:italic; text-align:right"><sup><sub style="font-size:1em">with love, always.　<a href="https://quotev.com/muffins" style="text-decoration:none">&copy;</a></sub></sup></td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+	</tbody>
+</table>

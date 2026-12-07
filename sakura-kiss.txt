@@ -1,0 +1,88 @@
+<table align="center" cellspacing="0" style="font-size:15px; text-align:left; width:270px">
+	<tbody>
+		<tr>
+			<td>
+			<table cellpadding="0" cellspacing="0" style="font-size:15px; width:268px">
+				<tbody>
+					<tr>
+						<td style="text-align:center; vertical-align:top; width:92px">
+						<div style="background-image:linear-gradient(#ffe3ec, #ffc2d1); border-radius:50%; border:1.5px dashed #d63384; box-shadow:#ffadd2 2px 2px 0px; height:76px; margin:0px auto; overflow:hidden; padding:3px; width:76px">
+						<div style="border-radius:50%; border:1px solid #d63384; box-shadow:#ffffff 0px 0px 0px 9999px inset; height:74px; max-height:74px; max-width:74px; overflow:hidden; width:74px"><img alt="" src="https://i.postimg.cc/s2gnCff5/1a0f7a555e86f90080e2fd7474b8bdd4.gif" style="border-radius:50%; border:0px; display:block; height:74px; max-height:74px; max-width:74px; object-fit:cover; width:74px" /></div>
+						</div>
+
+						<div class="uhLight" style="font-weight:1000; letter-spacing:0.5px; line-height:16px; margin-top:-14px; position:relative; text-align:center; text-shadow:#800f2f 0px 0px 1px, #800f2f 0px 0px 1px, #800f2f 0px 0px 1px, #800f2f 0px 0px 1px, #800f2f 0px 0px 1px, #800f2f 1px 1px 1px"><span style="font-family:georgia; font-size:12pt"><i>♡ muffins</i></span></div>
+						</td>
+						<td style="padding-left:6px; vertical-align:top">
+						<table cellpadding="0" cellspacing="0" style="font-size:15px; margin-bottom:4px; width:168px">
+							<tbody>
+								<tr>
+									<td style="width:124px">
+									<div style="border-bottom:1px dashed #d63384; height:17px; letter-spacing:1px; line-height:13px; overflow:hidden; text-shadow:#d63384 0px 22px 0px; width:122px">
+									<div style="margin-top:-22px; text-align:center"><span style="font-size:1em"><b>★ about &amp; dni&nbsp;</b></span></div>
+									</div>
+									</td>
+									<td style="font-size:8pt; text-align:right; width:44px">── 🍓</td>
+								</tr>
+							</tbody>
+						</table>
+
+						<div class="uhDark" style="border-color:#d63384; border-radius:0px 10px; border-style:solid dashed; border-width:1px; box-shadow:#ffffff 0px 0px 0px 9999px inset; height:58px; line-height:11.5px; overflow:auto; padding:4px 6px; text-align:justify; width:154px"><span style="font-size:8pt"><span style="font-family:georgia"><b>✦ , she/her</b></span>&bull; 18&nbsp;&bull; aquarius.&nbsp;<br />
+						&nbsp;i love anime, gaming, and food! My favorite video game is The Elder scrolls: VI but i also really love overwatch 2! i am a gm tank player so lmk if you wanna play ♡</span></div>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<table cellpadding="0" cellspacing="0" style="font-size:15px; margin-top:6px; width:268px">
+				<tbody>
+					<tr>
+						<td style="vertical-align:middle; width:118px">
+						<table cellpadding="0" cellspacing="0" style="font-size:15px; width:116px">
+							<tbody>
+								<tr>
+									<td style="width:55px">
+									<div style="border-radius:4px; border:1px solid #d63384; box-shadow:#ffadd2 2px 2px 0px; height:52px; max-height:52px; max-width:52px; overflow:hidden; padding:1px; width:52px"><img alt="" height="736" src="https://i.pinimg.com/736x/aa/6f/1f/aa6f1f8204e4ce6c93696d4003b34005.jpg" style="height:auto; width:736px" width="736" /></div>
+									</td>
+									<td style="width:6px">&nbsp;</td>
+									<td style="width:55px">
+									<div style="border-radius:4px; border:1px dashed #d63384; box-shadow:#ffadd2 2px 2px 0px; height:52px; max-height:52px; max-width:52px; overflow:hidden; padding:1px; width:52px"><img alt="" height="498" src="https://i.pinimg.com/originals/12/09/a0/1209a00cd4df9f01ee260333cc9932be.gif" style="height:auto; width:497px" width="497" /></div>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+						</td>
+						<td style="padding-left:6px; vertical-align:middle">
+						<div class="uhDark" style="border-radius:6px; border:1px solid #d63384; box-shadow:#fff0f6 0px 0px 0px 9999px inset; line-height:12px; padding:4px 6px; width:130px">
+						<div style="overflow:hidden; white-space:nowrap">▶ <b style="background-image:linear-gradient(#ffc2d1, #ffc2d1); border-radius:3px; font-family:georgia; font-size:8pt; font-weight:bold; padding:0px 4px">sakura kiss</b></div>
+
+						<div style="font-size:1em; margin-top:2px"><span style="font-size:15px; text-align:left"><span style="font-size:8pt">◠◠　⠀★</span> ̱</span>&nbsp;&nbsp;<span style="font-size:8pt">1:12<s>&nbsp;&nbsp;</s>●<s>&nbsp;&nbsp;</s>3:45</span></div>
+						</div>
+
+						<table cellpadding="0" cellspacing="0" style="font-size:15px; margin-top:4px; width:144px">
+							<tbody>
+								<tr>
+									<td style="padding-right:3px; width:69.0104px">
+									<div class="uhDark" style="border-radius:50px; border:1px solid #d63384; box-shadow:#ffffff 0px 0px 0px 9999px inset; line-height:11px; padding:2px 0px; text-align:center"><span style="font-family:courier new">index</span></div>
+									</td>
+									<td style="padding-left:3px; width:69.0104px">
+									<div class="uhDark" style="border-radius:50px; border:1px dashed #d63384; box-shadow:#ffe3ec 0px 0px 0px 9999px inset; line-height:11px; padding:2px 0px; text-align:center"><a href="https://quotev.com/muffins" style="font-family:georgia;font-size:1em;text-decoration:none"><i>credit</i></a></div>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<div class="uhGray" style="letter-spacing:1px; line-height:10px; margin-top:6px; text-align:center"><span style="font-size:8pt">─ㅤㅤ꒰ ꠆๑ &acute; ᨵ ` ๑ ꠆꒱ㅤㅤ⁺ㅤㅤkі𝗍𝗍іㅤㅤ┊ㅤ<u style="font-size:15px; letter-spacing:normal; text-align:left">🍮୭</u></span></div>
+			</td>
+		</tr>
+	</tbody>
+</table>

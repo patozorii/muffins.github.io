@@ -1,0 +1,67 @@
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="font-size:15px; text-align:left; width:258px">
+	<tbody>
+		<tr>
+			<td>
+			<div style="border-color:#d65b70; border-radius:3px; border-style:dashed; border-width:1px; width:256px">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" style="font-size:15px; margin:3px auto; width:248px">
+				<tbody>
+					<tr>
+						<td style="background-image:url(https://i.pinimg.com/originals/2b/64/ad/2b64ad00e99531ffe86c560906aa1b5b.gif); background-position:center center; background-repeat:no-repeat; background-size:cover; height:106px; width:248px">
+						<table border="0" cellpadding="0" cellspacing="0" style="font-size:15px; height:106px; width:248px">
+							<tbody>
+								<tr>
+									<td style="vertical-align:middle; width:28px">
+									<div class="uhLight" style="border-color:#d65b70; border-style:dashed; border-width:0px 1px 0px 0px; box-shadow:#fff8ed 999px 0px inset; filter:opacity(0.9); font-family:georgia; font-size:10pt; font-weight:bold; height:106px; line-height:19px; text-align:center; text-shadow:#d65b70 0px 0px 1px, #d65b70 0px 0px 1px, #d65b70 0px 0px 1px, #d65b70 0px 0px 1px, #f8c9df 1px 1px 0px; width:26px">
+									<div style="height:5px">&nbsp;</div>
+									L<br />
+									O<br />
+									V<br />
+									E<br />
+									♡</div>
+									</td>
+									<td style="vertical-align:top; width:220px">
+									<table border="0" cellpadding="0" cellspacing="0" style="font-size:15px; height:106px; width:220px">
+										<tbody>
+											<tr>
+												<td style="height:16px; vertical-align:top">
+												<div class="uhLight" style="font-family:courier new; font-size:8pt; line-height:12px; margin-right:5px; text-align:right; text-shadow:#b34b60 0px 0px 1px, #b34b60 0px 0px 1px, #b34b60 0px 0px 1px"><sup><sub style="font-size:1em">NO. 001 / &infin;</sub></sup></div>
+												</td>
+											</tr>
+											<tr>
+												<td style="height:45px">&nbsp;</td>
+											</tr>
+											<tr>
+												<td style="vertical-align:bottom">
+												<div class="uhLight" style="font-family:georgia; font-size:8pt; font-style:italic; line-height:12px; margin-right:8px; text-align:right; text-shadow:#b34b60 0px 0px 1px, #b34b60 0px 0px 1px, #b34b60 0px 0px 1px, #b34b60 0px 0px 1px">you&#39;ve done got my heart,</div>
+
+												<div class="uhLight" style="font-family:georgia; font-size:15pt; font-style:italic; font-weight:900; letter-spacing:-1px; line-height:25px; margin-bottom:4px; margin-right:8px; text-align:right; text-shadow:#d65b70 0px 0px 1px, #d65b70 0px 0px 1px, #d65b70 0px 0px 1px, #d65b70 0px 0px 1px, #d65b70 0px 0px 1px, #d65b70 0px 0px 1px, #fff0b2 1px 1px 0px, #a8c77d 2px 2px 0px, #a8c77d 3px 3px 0px"><u>dearest.</u></div>
+												</td>
+											</tr>
+										</tbody>
+									</table>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+			</div>
+
+			<table align="center" border="0" cellpadding="0" cellspacing="0" style="font-size:15px; margin-top:3px; width:250px">
+				<tbody>
+					<tr>
+						<td style="font-family:georgia; font-size:8pt; font-style:italic; text-align:left">♡ &nbsp; <b>gaara&nbsp;愛</b></td>
+						<td style="font-family:georgia; font-size:8pt; font-style:italic; text-align:right"><b>main.</b> &nbsp;/ ext. &nbsp;/ <a href="https://quotev.com/muffins" style="text-decoration:none">c.</a></td>
+					</tr>
+				</tbody>
+			</table>
+
+			<div style="box-shadow:#f8c9df 999px 0px inset; height:2px; margin:3px auto 0px; width:248px">&nbsp;</div>
+
+			<div style="box-shadow:#fff0b2 999px 0px inset; height:2px; margin:1px auto 0px; width:248px">&nbsp;</div>
+			</td>
+		</tr>
+	</tbody>
+</table>
