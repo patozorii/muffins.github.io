@@ -1,0 +1,78 @@
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="width:275px">
+	<tbody>
+		<tr>
+			<td>
+			<div class="uhDark" style="border-radius:4px; border:1px solid #c8b9df; box-shadow:#e9e2f2 0px 0px 2px 1px,#ffffff 0px 0px 0px 9999px inset; width:273px">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" style="width:259px">
+				<tbody>
+					<tr>
+						<td style="text-align:left">
+						<div class="uhDark" style="font-family:arial; font-size:8pt; line-height:9px; margin:3px 0px"><sup><sub><b>୨୧ introducing moka !</b></sub></sup></div>
+						</td>
+						<td style="text-align:right">
+						<div class="uhDark" style="font-family:arial; font-size:8pt; line-height:9px"><sup><sub><i>super real me.</i></sub></sup></div>
+						</td>
+					</tr>
+					<tr>
+						<td colspan="2">
+						<div style="border-top:1px dashed #b9a5db; line-height:1px">&nbsp;</div>
+						</td>
+					</tr>
+					<tr>
+						<td colspan="2">
+						<div style="border-radius:3px; border:1px solid #c8b9df; height:47px; margin-top:3px; overflow:hidden; width:257px"><img alt="" height="99" src="https://i.postimg.cc/wvgyjLPd/e47822493addb08415530891f1ad53ad210dd962.gif" style="display:block; height:47px; object-fit:cover; width:257px" width="540" /></div>
+						</td>
+					</tr>
+					<tr>
+						<td colspan="2">
+						<table align="center" border="0" cellpadding="0" cellspacing="0" style="margin-top:2px; width:96px">
+							<tbody>
+								<tr>
+									<td>
+									<div class="uhDark" style="border-radius:9px; border:1px solid #b9a5db; box-shadow:#f8f4fd 999px 0px inset; font-family:arial; font-size:8pt; font-weight:bold; line-height:11px; text-align:center; width:94px"><sup><sub>♡ moka ! ♡</sub></sup></div>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+						</td>
+					</tr>
+					<tr>
+						<td colspan="2" style="height:4px; line-height:4px">&nbsp;</td>
+					</tr>
+					<tr>
+						<td colspan="2">
+						<table align="center" border="0" cellpadding="0" cellspacing="0" style="width:259px">
+							<tbody>
+								<tr>
+									<td rowspan="2" style="vertical-align:top; width:43px">
+									<div style="height:45px; width:43px">&nbsp;</div>
+
+									<div style="height:0px">
+									<div style="margin-left:-9px; margin-top:-105px; width:40px"><img alt="" src="https://i.postimg.cc/Hs87kYx2/0e1dc067bec80ac6a4e60cb0ce821393-(1).png" style="display:block; height:112px; transform:rotate(-15deg); width:34px" /></div>
+									</div>
+									</td>
+									<td style="vertical-align:top; width:134px">
+									<div class="uhDark" style="border-radius:3px; border:1px dashed #b9a5db; box-shadow:#faf7ff 999px 0px inset; font-family:arial; font-size:8pt; height:34px; line-height:9px; overflow:auto; padding:2px; text-align:justify; width:126px"><sup><sub><b>profile.</b> moka, pronouns, alias. write a little introduction here. add your interests, hobbies and anything else you want people to know about you!</sub></sup></div>
+									</td>
+									<td style="vertical-align:top; width:82px">
+									<div class="uhDark" style="border-radius:3px; border:1px solid #c8b9df; font-family:arial; font-size:8pt; height:34px; line-height:9px; overflow:auto; padding:2px; text-align:justify; width:76px"><sup><sub><b>(dis)likes.</b><br />
+									<b>♡</b> illit, music, reading.<br />
+									<b>&times;</b> your dislikes here.</sub></sup></div>
+									</td>
+								</tr>
+								<tr>
+									<td colspan="2">
+									<div class="uhDark" style="font-family:arial; font-size:8pt; line-height:10px; text-align:center"><sup><sub>extended. ♡ playlist. ♡ <a href="https://www.quotev.com/muffins" style="text-decoration:none">credit.</a> </sub></sup></div>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+			</div>
+			</td>
+		</tr>
+	</tbody>
+</table>

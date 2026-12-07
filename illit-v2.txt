@@ -1,0 +1,56 @@
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="width:275px">
+	<tbody>
+		<tr>
+			<td>
+			<div class="uhDark" style="border-radius:4px; border:1px solid #d6b5c8; box-shadow:#f3dfe9 0px 0px 2px 1px,#ffffff 0px 0px 0px 9999px inset; width:273px">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" style="width:259px">
+				<tbody>
+					<tr>
+						<td colspan="2" style="text-align:left">
+						<div class="uhDark" style="font-family:arial; font-size:8pt; line-height:9px; margin:3px 0px"><sup><sub><b>♡ little things about me.</b></sub></sup></div>
+						</td>
+						<td style="text-align:right">
+						<div class="uhDark" style="font-family:arial; font-size:8pt; line-height:9px"><sup><sub><i>NO. 002</i></sub></sup></div>
+						</td>
+					</tr>
+					<tr>
+						<td colspan="3">
+						<div style="border-top:1px dashed #d6b5c8; line-height:3px">&nbsp;</div>
+						</td>
+					</tr>
+					<tr>
+						<td style="vertical-align:middle; width:86px">
+						<div style="border-radius:3px; border:1px solid #d6b5c8; height:96px; overflow:hidden; width:84px"><img alt="" src="https://i.pinimg.com/originals/52/09/d8/5209d81f20509433f2d16f37bebaa7e1.gif" style="display:block; height:96px; object-fit:cover; width:84px" /></div>
+						</td>
+						<td style="text-align:center; vertical-align:middle; width:44px"><img alt="" src="https://i.postimg.cc/wvdS7cD0/6a8b7fe05585d699ef8d7ad6ad066b21-(1).png" style="display:block; height:auto; transform:rotate(10deg); width:44px" /></td>
+						<td style="vertical-align:middle; width:129px">
+						<div class="uhDark" style="border-radius:9px; border:1px solid #d6b5c8; box-shadow:#f9eaf1 999px 0px inset; font-family:arial; font-size:8pt; line-height:11px; text-align:center; width:127px"><sup><sub><b>୨୧ moka ! ୨୧</b></sub></sup></div>
+
+						<div class="uhDark" style="font-family:arial; font-size:8pt; line-height:10px; margin:2px 0px; text-align:left"><sup><sub><b>name. pronouns. alias.</b></sub></sup></div>
+
+						<div class="uhDark" style="border-radius:3px; border:1px dashed #d6b5c8; box-shadow:#fff9fc 999px 0px inset; font-family:arial; font-size:8pt; height:34px; line-height:9px; overflow:auto; padding:3px; text-align:justify; width:121px"><sup><sub><b>about me.</b> write a little introduction here! add your hobbies, interests and favorite groups.<br />
+						<b>♡ likes.</b> illit, music, your favorite things.<br />
+						<b>&times; dislikes.</b> add your dislikes here. </sub></sup></div>
+
+						<div class="uhDark" style="border-radius:3px; border:1px solid #d6b5c8; box-shadow:#f9eaf1 999px 0px inset; font-family:arial; font-size:8pt; line-height:12px; margin-top:3px; text-align:center; width:127px"><sup><sub>♫ <b>playing:</b> Jellyous&nbsp;<i>(ILLIT)</i></sub></sup></div>
+
+						<div class="uhDark" style="font-family:arial; font-size:8pt; line-height:10px; margin-top:2px; text-align:center"><sup><sub>ext. / loves. / playlist. / <a href="https://www.quotev.com/muffins" style="text-decoration:none">c.</a> </sub></sup></div>
+						</td>
+					</tr>
+					<tr>
+						<td colspan="3">
+						<div style="line-height:4px">&nbsp;</div>
+						</td>
+					</tr>
+					<tr>
+						<td colspan="3">
+						<div style="border-top:1px dashed #d6b5c8; font-family:georgia; font-size:8pt; line-height:11px; text-align:center"><sup><sub><i>✧ &nbsp; boy you make me jellyous&nbsp; ♡</i></sub></sup></div>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+			</div>
+			</td>
+		</tr>
+	</tbody>
+</table>

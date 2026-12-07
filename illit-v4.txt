@@ -1,0 +1,83 @@
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="font-size:15px; text-align:left; width:290px">
+	<tbody>
+		<tr>
+			<td>
+			<div class="uhDark" style="border-radius:4px; border:1px solid #d8c7a7; box-shadow:#e9dfcc 0px 0px 2px 1px, #ffffff 0px 0px 0px 9999px inset; width:288px">
+			<table align="center" border="0" cellpadding="0" cellspacing="0" style="font-size:15px; margin:3px auto; width:274px">
+				<tbody>
+					<tr>
+						<td>
+						<div class="uhDark" style="border-radius:2px; border:1px solid #d8c7a7; box-shadow:#f5eddb 999px 0px inset; width:272px">
+						<table align="center" border="0" cellpadding="0" cellspacing="0" style="font-size:15px; width:264px">
+							<tbody>
+								<tr>
+									<td style="text-align:left; width:184px">
+									<div style="font-family:courier new; font-size:8pt; line-height:8px"><sup><sub style="font-size:1em">FAN CLUB ♡</sub></sup></div>
+
+									<div style="font-family:georgia; font-size:11pt; font-style:italic; font-weight:900; letter-spacing:-1px; line-height:13px">PINKMXSTER.</div>
+									</td>
+									<td style="text-align:right; width:80px">
+									<div style="font-family:courier new; font-size:8pt; line-height:8px"><sup><sub style="font-size:1em">MEMBER NO.</sub></sup></div>
+
+									<div style="font-family:courier new; font-size:8pt; line-height:11px"><b>000004</b></div>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+						</div>
+						</td>
+					</tr>
+					<tr>
+						<td>
+						<table border="0" cellpadding="0" cellspacing="0" style="font-size:15px; margin-top:3px; width:274px">
+							<tbody>
+								<tr>
+									<td style="vertical-align:top; width:80px">
+									<div style="border-radius:3px; border:1px solid #d8c7a7; height:60px; overflow:hidden; width:78px"><img alt="" src="https://i.postimg.cc/qqmMTMzd/istiravsllian-pindown-io-1796600683-ezgif-com-video-to-gif-converter.gif" style="display:block; height:60px; object-fit:cover; width:78px" /></div>
+									</td>
+									<td style="width:5px">&nbsp;</td>
+									<td style="vertical-align:top; width:149px">
+									<div class="uhDark" style="border-bottom:1px dashed #d8c7a7; font-family:georgia; font-size:11pt; font-style:italic; font-weight:900; letter-spacing:-1px; line-height:13px">moka ! ♡</div>
+
+									<div class="uhDark" style="font-family:arial; font-size:8pt; line-height:9px; margin-top:1px"><sup><sub style="font-size:1em"><b>bias:</b> name. / <b>fav song:</b> song.</sub></sup></div>
+
+									<div class="uhDark" style="border-radius:2px; border:1px dashed #d8c7a7; box-shadow:#fffaf2 999px 0px inset; font-family:arial; font-size:8pt; height:30px; line-height:9px; margin-top:2px; overflow:auto; padding:2px; text-align:justify; width:143px"><sup><sub style="font-size:1em"><b>about the member.</b> name, pronouns, alias. write a little introduction here!<br />
+									<b>♡ likes.</b> illit, music, your favorite things.<br />
+									<b>&times; dislikes.</b> add your dislikes here.</sub></sup></div>
+									</td>
+									<td style="text-align:center; vertical-align:top; width:40px">
+									<div style="height:58px; overflow:visible; width:40px"><img alt="" src="https://i.postimg.cc/Hs87kYx2/0e1dc067bec80ac6a4e60cb0ce821393-(1).png" style="display:block; height:auto; margin-left:5px; margin-top:-8px; transform:rotate(12deg); width:31px" /></div>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+						</td>
+					</tr>
+					<tr>
+						<td>
+						<div style="border-top:1px dashed #d8c7a7; margin-top:3px">
+						<table border="0" cellpadding="0" cellspacing="0" style="font-size:15px; width:274px">
+							<tbody>
+								<tr>
+									<td style="vertical-align:middle; width:70px">
+									<div class="uhDark" style="font-family:arial; font-size:9pt; letter-spacing:-1px; line-height:11px">▌│▌▌│▌││▌▌│▌</div>
+									</td>
+									<td style="vertical-align:middle; width:90px">
+									<div class="uhDark" style="font-family:courier new; font-size:8pt; line-height:9px"><sup><sub style="font-size:1em">VALID FOREVER ♡</sub></sup></div>
+									</td>
+									<td style="text-align:right; vertical-align:middle; width:114px">
+									<div class="uhDark" style="font-family:arial; font-size:8pt; line-height:10px"><sup><sub style="font-size:1em">ext. / playlist. / <a href="https://www.quotev.com/muffins" style="text-decoration:none">c.</a></sub></sup></div>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+						</div>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+			</div>
+			</td>
+		</tr>
+	</tbody>
+</table>
