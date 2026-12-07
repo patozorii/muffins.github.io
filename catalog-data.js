@@ -1,5 +1,13 @@
 const layouts = [
   {
+    "name": "Dinner Date",
+    "category": "About",
+    "password": "dinner date",
+    "preview": "previews/dinner-date.gif",
+    "code": "codes/dinner-date.txt",
+    "note": ""
+  }, 
+  {
     "name": "My Love All Mine",
     "category": "Interests",
     "password": "my love all mine",
